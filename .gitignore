@@ -1,0 +1,7 @@
+# API 키와 대화 기록은 %USERPROFILE%\.deepseek 에 저장되지만, 실수로 복사해 와도 올라가지 않게 막습니다.
+api-key.txt
+claude-config/
+.env
+
+# Claude Code 개인 설정
+.claude/settings.local.json

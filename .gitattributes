@@ -1,0 +1,3 @@
+# Windows PowerShell 5.1이 한글을 올바르게 읽으려면 .ps1의 UTF-8 BOM과 CRLF가 그대로 유지되어야 합니다.
+*.ps1 -text
+*.cmd -text
